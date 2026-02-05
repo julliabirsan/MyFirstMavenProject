@@ -8,6 +8,7 @@ public class Main {
 
             //select clasic+ view + select cu function
             Statement statement = connection.createStatement();
+            //file changed
             String sqlQuertSelect = "select nume, prenume, salariu, salariu_anual(salariu) as salariu_pe_an\n" +
                     "from angajati;";
             ResultSet resultSet = statement.executeQuery(sqlQuertSelect);
